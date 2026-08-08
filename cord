@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>NEXUS Gaming Hub</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #070914;
+      color: white;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 7%;
+      background: #0b0f20;
+      border-bottom: 1px solid #252b45;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+      letter-spacing: 3px;
+    }
+
+    .logo span {
+      color: #55e6ff;
+    }
+
+    nav a {
+      color: #aaa;
+      text-decoration: none;
+      margin-left: 25px;
+    }
+
+    nav a:hover {
+      color: white;
+    }
+
+    .hero {
+      min-height: 75vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px 20px;
+
+      background:
+        radial-gradient(circle at center,
+        #202d68 0%,
+        #0c1128 40%,
+        #070914 75%);
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 8px 15px;
+      border: 1px solid #3e527e;
+      border-radius: 30px;
+      color: #66eaff;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: clamp(50px, 10vw, 100px);
+      line-height: 0.95;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      color: #aeb8d5;
+      font-size: 18px;
+      max-width: 600px;
+      margin: auto;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 15px 28px;
+      background: linear-gradient(135deg, #55e6ff, #7565ff);
+      color: white;
+      text-decoration: none;
+      border-radius: 12px;
+      font-weight: bold;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+    }
+
+    section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 70px 20px;
+    }
+
+    h2 {
+      font-size: 32px;
+      margin-bottom: 30px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .card {
+      background: #101528;
+      border: 1px solid #252d4a;
+      border-radius: 18px;
+      padding: 20px;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      border-color: #4c6aa5;
+    }
+
+    .icon {
+      height: 140px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #203c62, #713bb0);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 55px;
+      margin-bottom: 20px;
+    }
+
+    .card p {
+      color: #929dbb;
+      margin-top: 10px;
+      line-height: 1.6;
+    }
+
+    .leaderboard {
+      background: #101528;
+      border: 1px solid #252d4a;
+      border-radius: 18px;
+      overflow: hidden;
+    }
+
+    .player {
+      display: flex;
+      justify-content: space-between;
+      padding: 18px 20px;
+      border-bottom: 1px solid #252d4a;
+    }
+
+    .xp {
+      color: #60e7ff;
+      font-weight: bold;
+    }
+
+    .cta {
+      text-align: center;
+      margin: 30px 20px 70px;
+      padding: 60px 20px;
+      border-radius: 25px;
+      background: #111936;
+      border: 1px solid #29365d;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: #68728e;
+      border-top: 1px solid #20263c;
+    }
+
+    @media (max-width: 700px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      nav a {
+        display: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="logo">
+      NE<span>X</span>US
+    </div>
+
+    <div>
+      <a href="#home">HOME</a>
+      <a href="#news">NEWS</a>
+      <a href="#ranking">RANKING</a>
+    </div>
+  </nav>
+
+
+  <!-- Hero -->
+  <div class="hero" id="home">
+    <div>
+
+      <div class="badge">
+        NEXT-GEN GAMING HUB
+      </div>
+
+      <h1>
+        ENTER THE<br>
+        BATTLE.
+      </h1>
+
+      <p>
+        Your next adventure awaits.
+        Discover games, compete with players,
+        and climb the leaderboard.
+      </p>
+
+      <a class="btn" href="#news">
+        PLAY NOW →
+      </a>
+
+    </div>
+  </div>
+
+
+  <!-- News -->
+  <section id="news">
+
+    <h2>
+      Latest News
+    </h2>
+
+    <div class="grid">
+
+      <div class="card">
+        <div class="icon">⚔️</div>
+        <h3>New Season</h3>
+        <p>
+          A brand-new season has arrived
+          with fresh challenges and rewards.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="icon">🚀</div>
+        <h3>Major Update</h3>
+        <p>
+          New features, improved performance,
+          and exciting changes are here.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="icon">🏆</div>
+        <h3>Community Cup</h3>
+        <p>
+          Compete, earn points and prove
+          that you belong at the top.
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- Ranking -->
+  <section id="ranking">
+
+    <h2>
+      Leaderboard
+    </h2>
+
+    <div class="leaderboard">
+
+      <div class="player">
+        <span>🥇 ShadowX</span>
+        <span class="xp">12,450 XP</span>
+      </div>
+
+      <div class="player">
+        <span>🥈 PlayerOne</span>
+        <span class="xp">11,820 XP</span>
+      </div>
+
+      <div class="player">
+        <span>🥉 Moss</span>
+        <span class="xp">10,990 XP</span>
+      </div>
+
+      <div class="player">
+        <span>🎮 Nova</span>
+        <span class="xp">9,740 XP</span>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- Call to action -->
+  <div class="cta">
+
+    <h2>
+      READY TO PLAY?
+    </h2>
+
+    <p style="color:#929dbb; margin-bottom:25px;">
+      Your journey starts here.
+    </p>
+
+    <a class="btn" href="#home">
+      START NOW
+    </a>
+
+  </div>
+
+
+  <footer>
+    © 2026 NEXUS Gaming Hub
+  </footer>
+
+</body>
+</html>
